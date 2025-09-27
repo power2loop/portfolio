@@ -27,7 +27,7 @@ const Skill = () => {
         { name: "Tailwind", icon: tailwindlogo },
         { name: "C++", icon: cppLogo },
         { name: "Python", icon: pythonLogo },
-        { name: "PostgreySQL", icon: PostgreSQLlogo },
+        { name: "PostgreSQL", icon: PostgreSQLlogo },
     ];
 
     return (
